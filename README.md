@@ -28,8 +28,8 @@ Claude Code가 Git을 다룰 때 위험한 작업을 사전에 막고, 세션 �
 마켓플레이스를 등록한 뒤 플러그인을 설치합니다.
 
 ```bash
-/plugin marketplace add kyerimrim/git_safety_guard
-/plugin install git-safety-guard@kyerimrim-marketplace --scope user
+claude plugin marketplace add kyerimrim/git_safety_guard
+claude install git-safety-guard@kyerimrim-marketplace --scope user
 ```
 
 현재 프로젝트에만 적용하려면 `--scope local`을 씁니다.

@@ -1,0 +1,12 @@
+{
+  "name": "kyerimrim-marketplace",
+  "description": "kyerimrim의 Claude Code 플러그인 모음",
+  "owner": { "name": "kyerimrim" },
+  "plugins": [
+    {
+      "name": "git-safety-guard",
+      "source": "./",
+      "description": "위험한 Git 명령, 민감 정보, 대용량 파일, 커밋 컨벤션 위반을 사전에 차단하는 Git 안전 훅"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "git-safety-guard",
+  "version": "1.0.0",
+  "description": "Claude Code의 Git 작업을 사전에 검사하는 훅. 위험한 명령, main 직접 커밋, 커밋 메시지 위반, 민감 정보, 대용량 파일을 차단하고 세션 시작·종료 때 Git 상태를 안내합니다.",
+  "author": { "name": "kyerimrim" },
+  "repository": "https://github.com/kyerimrim/git_safety_guard"
+}
